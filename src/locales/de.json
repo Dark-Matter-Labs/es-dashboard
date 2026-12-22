@@ -45,6 +45,99 @@
     "data_source": "Datengrundlage",
     "data_source_text": "Baumbestandsdaten von den bezirklichen Straßen- und Grünflächenämtern, basierend auf GRIS Berlin (Grünflächeninformations- und -managementsystem). Die Daten sind unter der Datenlizenz Deutschland - Zero - Version 2.0 verfügbar.",
     "supported_by": "Unterstützt von",
-    "map_legend": "Potentiell gefährdete Bäume - Klicken Sie auf das Kästchen, um die Sichtbarkeit umzuschalten"
+    "map_legend": "Potentiell gefährdete Bäume - Klicken Sie auf das Kästchen, um die Sichtbarkeit umzuschalten",
+    "total_valuation_axis": "Gesamtbewertung",
+    "per_year_axis": "€ pro Jahr",
+    "total_axis": "Total",
+    "more_info": "Weitere Informationen",
+    "open_menu": "Hauptmenü öffnen",
+    "language": "Sprache",
+    "valuation": {
+      "groups": {
+        "climate": "Anpassung an den Klimawandel und Abschwächung seiner Folgen",
+        "water": "Wassermanagement und Hochwasserschutz",
+        "health": "Gesundheit & Wohlbefinden"
+      },
+      "functions": {
+        "shelter": "Schutz vor Wind",
+        "heatIsland": "Reduzierung des städtischen Wärmeinseleffekts",
+        "carbon": "Kohlenstoffspeicherung und -bindung",
+        "rainwater": "Auffangen, Speichern und Versickern von Regenwasser",
+        "exercise": "Bereitstellung attraktiver Möglichkeiten für Fußgänger und Radfahrer",
+        "mentalHealth": "Linderung von Stress und psychischen Erkrankungen",
+        "airQuality": "Verbesserung der Luftqualität"
+      },
+      "function_totals": {
+        "shelter": "Schutz vor Wind",
+        "heatIsland": "Reduzierung des städtischen Wärmeinseleffekts",
+        "carbon": "Kohlenstoffspeicherung und -bindung",
+        "rainwater": "Auffangen, Speichern und Versickern von Regenwasser",
+        "exercise": "Bereitstellung attraktiver Bewegungsmöglichkeiten",
+        "mentalHealth": "Linderung von Stress und psychischen Erkrankungen",
+        "airQuality": "Verbesserung der Luftqualität"
+      },
+      "function_stack": {
+        "shelter": "Schutz vor Wind",
+        "heatIsland": "Reduzierter städtischer Wärmeinseleffekt",
+        "carbon": "Kohlenstoffspeicherung und -bindung",
+        "rainwater": "Auffangen, Speichern und Versickern von Regenwasser",
+        "exercise": "Bereitstellung von Bewegungsmöglichkeiten",
+        "mentalHealth": "Linderung von Stress und psychischen Erkrankungen",
+        "airQuality": "Verbesserung der Luftqualität"
+      },
+      "tools": {
+        "heatingEnergy": "Gebäudeenergieeinsparung beim Heizen",
+        "heatingCarbon": "Vermeidung von CO2-Emissionen durch Gebäudeenergieeinsparung beim Heizen",
+        "surfaceTemperature": "Reduzierte Spitzenoberflächentemperaturen im Sommer",
+        "heatMortality": "Reduzierte hitzebedingte Sterblichkeit",
+        "heatMorbidity": "Reduzierte Krankenhauskosten durch hitzebedingte Morbidität",
+        "carbonSequestration": "Kohlenstoffbindung durch Bäume",
+        "stormwater": "Energie- und CO2-Einsparungen durch geringere Regenwassermengen in der Mischkanalisation",
+        "stormwaterCarbonOnly": "Reduzierte CO2-Emissionen",
+        "activeTravelMortality": "Geringere Sterblichkeit durch vermehrtes Gehen und Radfahren",
+        "mentalHealth": "Einsparungen bei den Gesundheitskosten durch verbesserte psychische Gesundheit aus Sicht der Umwelt im Haushalt",
+        "mentalHealthLoss": "Einsparungen bei den Gesundheitskosten durch psychische Störungen",
+        "airPollution": "Reduzierte Luftverschmutzung"
+      },
+      "units": {
+        "energySaved": "Eingesparte Energie in kWh/Jahr",
+        "carbonNotEmitted": "kgCO2/Jahr nicht emittiert",
+        "surfaceTemperatureReduction": "°C zur Reduzierung der Oberflächentemperatur",
+        "surfaceTemperatureChange": "°C in der Oberflächentemperatur",
+        "livesSaved": "Gerettete Leben pro Jahr",
+        "patientDays": "Patiententage pro Jahr",
+        "carbonSequestered": "kg CO2e gebunden",
+        "waterDiverted": "L/Jahr aus der Kanalisation abgeleitetes Wasser",
+        "carbonSaved": "Eingesparte tCO2e/Jahr",
+        "people": "Personenzahl",
+        "patients": "Anzahl der Patienten",
+        "no2Removed": "t/Jahr entferntes NO2",
+        "o3Removed": "t/Jahr entferntes O3",
+        "so2Removed": "t/Jahr entferntes SO2",
+        "pm25Removed": "t/Jahr entferntes PM2.5"
+      },
+      "scenarios": {
+        "baseline": {
+          "title": "Ausgangslage",
+          "description": "Wert der Ökosystemdienstleistungen durch alle vorhandenen Bäume in einem Puffer von 50m von der Straße.",
+          "detail": "Allen bestehenden Bäumen innerhalb eines 50-m-Pufferbereichs entlang der Hauptverlängerung der Straßenbahnlinie (Osnabrücker Straße, Kaiserin-Augusta-Allee und Tegeler Weg)."
+        },
+        "optimistic": {
+          "title": "Szenario A - Optimistisch",
+          "description": "Wert der Ökosystemdienstleistungen von Bäumen, die gefällt werden sollen, laut eines Gutachtens im Auftrag der BVG.",
+          "detail": "Bäume, deren Fällung laut eines Gutachtens der BVG geplant ist."
+        },
+        "realistic": {
+          "title": "Szenario B - Realistisch",
+          "description": "Der Wert der Ökosystemdienstleistungen aller Bäume gilt als vom Fällen bedroht, wenn sie innerhalb der Baufläche liegen oder ihr Kronendurchmesser auf Grundlage der Berliner Baumschutzverordnung mit der Baufläche überlappt.",
+          "detail": "Bäume, die aufgrund ihrer Nähe zum Baugebiet von der Fällung bedroht sind, gemäß der Berliner Baumschutzverordnung."
+        },
+        "alternative": {
+          "title": "Szenario C - Alternative",
+          "description": "Eine neue Trasse wird auf Grundlage anderer, in den Bauantragsunterlagen aufgeführter Verlängerungsoptionen geprüft. Alle Bäume gelten als gefährdet, gefällt zu werden, wenn ein 1,5 m breiter Puffer von ihrer Krone in den Baubereich hineinragt.",
+          "detail": "Gefährdete Bäume bei der Verlängerung der Straßenbahnlinie auf einer alternativen Route."
+        }
+      }
+    }
   }
 }

@@ -1,8 +1,34 @@
-# React + Vite
+# ES Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tree valuation dashboard for Berlin's Mierendorff Island. It compares the
+ecosystem service value of four tree canopy scenarios, in German and English.
 
-Currently, two official plugins are available:
+## Setup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+You need Node 20 or 22, Yarn 1 and a Mapbox public access token.
+
+```bash
+cp .env.example .env
+```
+
+Add the token to `.env` as `VITE_MAPBOX_TOKEN`, then:
+
+```bash
+yarn install
+```
+
+```bash
+yarn dev
+```
+
+`yarn build` writes the site to `dist`. `yarn lint` runs ESLint and `yarn test`
+checks the dataset and translations.
+
+## Changing content
+
+- `src/data/scenarios.js` holds every figure once, for both languages.
+- `src/locales/de.json` and `src/locales/en.json` hold all text.
+- `src/data/*.geojson` holds the map data. The build serves these files, so a
+  change goes live with the next deploy.
+
+Add `?lang=en` or `?lang=de` to the URL to link to one language.
