@@ -14,7 +14,7 @@ export default function ScenarioComparison() {
   return (
     <div className="py-10">
       <h3 className="text-gray-800 pb-8">{t("scenario_comp_title")}</h3>
-      <div className="pb-10">
+      <div className="mb-10 overflow-x-auto">
         <ComparisonTable />
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
