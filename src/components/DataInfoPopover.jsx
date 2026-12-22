@@ -1,17 +1,19 @@
 import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
 import PropTypes from "prop-types";
+import { useTranslation } from "react-i18next";
 import infoIcon from "../assets/info-icon.svg";
 
 export default function DataInfoPopover({ description }) {
+  const { t } = useTranslation();
+
   return (
     <span className="pl-1.5 inline-block align-middle">
       <Popover className="relative">
-        <PopoverButton className="inline-flex items-center ">
-          <img
-            src={infoIcon}
-            aria-hidden="true"
-            className="h-5 w-5 text-dark-wood-400"
-          />
+        <PopoverButton
+          aria-label={t("more_info")}
+          className="inline-flex items-center "
+        >
+          <img src={infoIcon} alt="" className="h-5 w-5 text-dark-wood-400" />
         </PopoverButton>
 
         <PopoverPanel
@@ -28,5 +30,5 @@ export default function DataInfoPopover({ description }) {
 }
 
 DataInfoPopover.propTypes = {
-  description: PropTypes.string,
+  description: PropTypes.string.isRequired,
 };

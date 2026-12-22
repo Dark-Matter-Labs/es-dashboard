@@ -1,9 +1,6 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @font-face {
   font-family: "ABCFavorit";
+  font-display: swap;
   src:
     local("ABCFavorit"),
     local("ABCFavorit"),
@@ -13,6 +10,7 @@
 
 @font-face {
   font-family: "ABCFavorit Book";
+  font-display: swap;
   src:
     local("ABCFavorit Book"),
     local("ABCFavorit-Book"),

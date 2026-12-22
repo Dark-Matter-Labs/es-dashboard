@@ -45,6 +45,99 @@
     "data_source": "Data Source",
     "data_source_text": " Tree inventory data from district street and green space authorities, based on GRIS Berlin (Green Space Information and Management System). The data is available under the Data License Germany - Zero - Version 2.0.",
     "supported_by": "Supported by",
-    "map_legend": "Potential trees at risk - click box to toggle visibility"
+    "map_legend": "Potential trees at risk - click box to toggle visibility",
+    "total_valuation_axis": "Total Valuation",
+    "per_year_axis": "€ per year",
+    "total_axis": "Total",
+    "more_info": "More information",
+    "open_menu": "Open main menu",
+    "language": "Language",
+    "valuation": {
+      "groups": {
+        "climate": "Climate Change Adaptation & Mitigation",
+        "water": "Water Management & Flood Alleviation",
+        "health": "Health & Well-being"
+      },
+      "functions": {
+        "shelter": "Shelter from wind",
+        "heatIsland": "Reduction of urban heat island effect",
+        "carbon": "Carbon storage and sequestration",
+        "rainwater": "Interception, storage and infiltration of rainwater",
+        "exercise": "Provision of attractive opportunities for walking and cycling",
+        "mentalHealth": "Stress and mental illness alleviation",
+        "airQuality": "Air pollution removal"
+      },
+      "function_totals": {
+        "shelter": "Shelter from wind",
+        "heatIsland": "Reduction of urban heat island effect",
+        "carbon": "Carbon storage and sequestration",
+        "rainwater": "Interception, storage and infiltration of rainwater",
+        "exercise": "Provision of attractive opportunities for exercise",
+        "mentalHealth": "Stress and mental illness alleviation",
+        "airQuality": "Air pollution removal"
+      },
+      "function_stack": {
+        "shelter": "Shelter from wind",
+        "heatIsland": "Reduced Urban heat island effect",
+        "carbon": "Carbon Storage and Sequestration",
+        "rainwater": "Interception, storage and infiltration of rainwater",
+        "exercise": "Provision of opportunities for exercise",
+        "mentalHealth": "Stress and mental illness alleviation",
+        "airQuality": "Air Pollution Removal"
+      },
+      "tools": {
+        "heatingEnergy": "Reduced building energy consumption for heating",
+        "heatingCarbon": "Avoided carbon emissions from building energy saving for heating",
+        "surfaceTemperature": "Reduced peak summer surface temperatures",
+        "heatMortality": "Reduced Heat-Related Mortality",
+        "heatMorbidity": "Reduced Hospital Costs from Heat-Related Morbidity",
+        "carbonSequestration": "Carbon sequestered by trees",
+        "stormwater": "Energy and carbon emissions savings from reduced stormwater volume entering combined sewers",
+        "stormwaterCarbonOnly": "Reduced carbon emissions",
+        "activeTravelMortality": "Reduced mortality from increased walking and cycling",
+        "mentalHealth": "Health cost savings from improved mental health from view to green from household",
+        "mentalHealthLoss": "Health cost savings from mental health disorders",
+        "airPollution": "Reduced air pollution"
+      },
+      "units": {
+        "energySaved": "kWh/yr energy saved",
+        "carbonNotEmitted": "kgCO2/yr not emitted",
+        "surfaceTemperatureReduction": "°C in surf. temperature reduction",
+        "surfaceTemperatureChange": "°C in surf. temperature",
+        "livesSaved": "lives saved per yr",
+        "patientDays": "patient days per yr",
+        "carbonSequestered": "kgCO2e sequestered",
+        "waterDiverted": "L/yr water diverted from sewers",
+        "carbonSaved": "tCO2e/yr carbon saved",
+        "people": "number of people",
+        "patients": "number of patients",
+        "no2Removed": "t/yr of NO2 removed",
+        "o3Removed": "t/yr of O3 removed",
+        "so2Removed": "t/yr of SO2 removed",
+        "pm25Removed": "t/yr of PM2.5 removed"
+      },
+      "scenarios": {
+        "baseline": {
+          "title": "Baseline",
+          "description": "Ecosystem Services value from all existing trees in a 50m buffer from road.",
+          "detail": "All existing trees within a 50m buffer along the main tramline extension (Osnabrücker Str., Kaiserin-Augusta-Allee, and Tegeler Weg)."
+        },
+        "optimistic": {
+          "title": "Scenario A - Optimistic",
+          "description": "Ecosystem Services value from trees that are to be cut according to a technical survey commissioned by BVG (public transport agency).",
+          "detail": "Trees that are planned to be cut down according to a technical survey conducted by the BVG (public transport agency)."
+        },
+        "realistic": {
+          "title": "Scenario B - Realistic",
+          "description": "Total ecosystem service valuation relates to all trees that are located within the construction area or their crown diameter area overlaps with the construction area based on the Berlin Tree Protection Ordinance - and therefore are at risk of being cut down",
+          "detail": "Trees at risk of removal due to their proximity to the construction area, in compliance with the Berlin Tree Protection Ordinance."
+        },
+        "alternative": {
+          "title": "Scenario C - Alternative",
+          "description": "A new route is considered based on other extension route options shown in pre-planning application documents. All trees are considered at risk of being cut if a 1.5m buffer from their crown overlaps within the construction area.",
+          "detail": "Trees at risk of removal if tramline extension is constructed in an alternative route."
+        }
+      }
+    }
   }
 }
